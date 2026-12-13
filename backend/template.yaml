@@ -45,7 +45,7 @@ Parameters:
 
 Globals:
   Function:
-    Runtime: nodejs20.x
+    Runtime: nodejs22.x
     Architectures:
       - arm64
     MemorySize: 256
@@ -102,7 +102,7 @@ Resources:
       Environment:
         Variables:
           POLLY_VOICE_ID: !Ref PollyVoiceId
-          POLLY_ENGINE: neural
+          POLLY_ENGINE: standard
           POLLY_NORMAL_RATE: "94%"
           POLLY_SLOW_RATE: "76%"
       Policies:
