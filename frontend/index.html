@@ -285,7 +285,7 @@
               </button>
               <button type="button" class="btn btn-quiet" id="btn-complete-report">
                 <span class="btn-icon-inline" data-icon="report"></span>
-                <span>Ver dossier</span>
+                <span>Ver Reporte</span>
               </button>
             </div>
           </div>
@@ -321,7 +321,7 @@
           <header class="dossier-masthead">
             <div class="dossier-title-group">
               <p class="eyebrow">Seguimiento pedagógico</p>
-              <h1 class="display-title" tabindex="-1">Dossier para Familia y Aula</h1>
+              <h1 class="display-title" tabindex="-1">Reporte para Familia y Aula</h1>
               <p class="lead-copy" id="report-meta">Resumen de avances fonológicos y apoyos de escucha utilizados.</p>
             </div>
             <div class="dossier-actions no-print">
@@ -368,6 +368,31 @@
             <strong>Nota pedagógica:</strong> LetraAmiga acompaña la práctica fonológica mediante el juego libre de estrés.
             Este resumen orienta a familias y docentes y <strong>no sustituye una valoración clínica o psicopedagógica</strong>.
           </p>
+
+          <details class="aws-disclosure no-print">
+            <summary class="aws-summary">
+              <span>Opciones de progreso y orientación</span>
+              <span class="aws-summary-hint">Mostrar</span>
+            </summary>
+            <div class="aws-disclosure-body">
+              <div class="aws-toolbar">
+              <!----------------------------->
+              <span class="micro-label" id="aws-sync-status">Modo local: configura API_BASE_URL en Amplify para activar DynamoDB, Polly y Bedrock.</span> 
+                <div class="aws-toolbar-actions">
+                  <button type="button" class="btn btn-chip" id="btn-aws-save">
+                    <span id="aws-save-label">Guardar progreso</span>
+                  </button>
+                  <button type="button" class="btn btn-chip" id="btn-aws-analyze">
+                    <span id="aws-analyze-label">Obtener orientación asistida</span>
+                  </button>
+                </div>
+              </div>
+              <!----------------------------->
+              <pre class="json-preview" id="report-json" tabindex="0" role="region" aria-label="Payload JSON para AWS"></pre>
+            </div>
+          </details>
+
+          
         </article>
       </section>
     </main>
