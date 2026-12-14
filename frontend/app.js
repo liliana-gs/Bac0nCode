@@ -1244,7 +1244,7 @@ function bindEvents() {
       queueOfflineSession(lastAwsPayload);
       label.textContent = "En cola offline";
       statusEl.textContent = "Sin internet: la sesión se guardará en DynamoDB automáticamente al volver la conexión.";
-      setTimeout(() => { label.textContent = "Guardar en DynamoDB"; }, 2200);
+      setTimeout(() => { label.textContent = "Guardar progreso"; }, 2200);
       return;
     }
     try {
@@ -1258,7 +1258,7 @@ function bindEvents() {
       statusEl.textContent = `Guardada en cola local para reintento (${err.message}).`;
     }
     setTimeout(() => {
-      label.textContent = "Guardar en DynamoDB";
+      label.textContent = "Guardar progreso";
     }, 2200);
   });
 
@@ -1284,7 +1284,7 @@ function bindEvents() {
       statusEl.textContent = `No se pudo consultar Bedrock: ${err.message}`;
     }
     setTimeout(() => {
-      label.textContent = "Orientación Bedrock";
+      label.textContent = "Obtener orientación asistida";
     }, 2200);
   });
 
