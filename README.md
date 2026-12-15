@@ -14,7 +14,7 @@ Cerca del **10 % de la población en edad escolar presenta dislexia**, enfrentan
 * **Juego libre de estrés:** Sin relojes, vidas ni castigos por equivocarse.
 * **Accesibilidad integral:** Tipografía *Lexend*, papel cálido de bajo deslumbramiento, modo oscuro, espaciado adaptado a dislexia, pictogramas SVG y modo *offline-first*.
 * **Escucha adaptativa:** Síntesis de voz a dos velocidades (*Normal* y *Despacito*) mediante Amazon Polly y SSML (con respaldo local mediante `Web Speech API`).
-* **Acompañamiento a adultos:** Dossier pedagógico para familia y aula con indicadores cualitativos, actividades sugeridas en casa sin pantallas, exportación a PDF y orientación asistida por IA generativa (Amazon Nova Lite).
+* **Acompañamiento a adultos:** Resumen pedagógico para familia y aula con indicadores cualitativos, actividades sugeridas en casa sin pantallas, exportación a PDF y orientación asistida por IA generativa (Amazon Nova Lite).
 
 ---
 
