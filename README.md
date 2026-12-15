@@ -1,6 +1,7 @@
 # 📖 LetraAmiga
 
-**Cuaderno web interactivo *mobile-first* sin temporizadores ni penalizaciones, diseñado para que niñas y niños de 4 a 9 años con dislexia practiquen la conciencia fonológica, discriminación de letras simétricas y segmentación silábica a su propio ritmo.**  
+**Cuaderno web interactivo *mobile-first* sin temporizadores ni penalizaciones, diseñado para que niñas y niños de 4 a 9 años con dislexia practiquen la conciencia fonológica, discriminación de letras simétricas y segmentación silábica a su propio ritmo.**
+
 **Combina ejercicios lúdicos accesibles, narración adaptativa con Amazon Polly y orientaciones pedagógicas generadas con IA (Amazon Bedrock) para acompañar a familias y docentes.**
 
 ---
