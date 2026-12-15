@@ -22,17 +22,20 @@ Cerca del **10 % de la población en edad escolar presenta dislexia**, enfrentan
 
 A continuación se muestran las vistas principales del cuaderno interactivo en funcionamiento:
 
-| Portada Editorial | Selección de Etapa | Sendero de Lectura | Estación 01 · Burbuja de Sonidos |
+| Portada Editorial | Selección de Etapa | Sendero de Lectura | Elige a tu compañero |
 | :---: | :---: | :---: | :---: |
-| ![Portada Editorial](docs/screenshots/portada.jpg) | ![Selección de Etapa](docs/screenshots/etapas.jpg) | ![Sendero de Lectura](docs/screenshots/sendero.jpg) | ![Burbuja de Sonidos](docs/screenshots/estacion-01.jpg) |
-| *Bienvenida al cuaderno fonológico sin cronómetros ni castigos.* | *Adaptación por edad: Etapa Semilla (4–6 años) y Etapa Explorador (7–9 años).* | *Recorrido libre por las 4 estaciones fonológicas con Bacon.* | *Identificación de sonido inicial (`SOL`) con narración Normal o Despacito.* |
+| ![Portada Editorial](docs/screenshots/portada.jpg) | ![Selección de Etapa](docs/screenshots/etapas.jpg) | ![Sendero de Lectura](docs/screenshots/sendero-lectura.jpg) | ![Elige a tu compañero](docs/screenshots/elige-companero.jpg) |
+| *Bienvenida al cuaderno fonológico sin cronómetros ni castigos.* | *Adaptación por edad: Etapa Semilla (4–6 años) y Etapa Explorador (7–9 años).* | *Recorrido libre por las 4 estaciones fonológicas con Bacon.* | *Selección de guía ilustrado en SVG: Bacon, Luna, Sol, Nube y Ámbar.* |
 
-| Estación 02 · Eco de Rimas | Estación 03 · Espejo de Letras | Vestidor de Compañeros | Familia y Aula (Orientación IA) |
+| Estación 01 · Burbuja de Sonidos | Estación 02 · Eco de Rimas | Estación 03 · Espejo de Letras | Estación 04 · Tren de Sílabas |
 | :---: | :---: | :---: | :---: |
-| ![Eco de Rimas](docs/screenshots/estacion-02.jpg) | ![Espejo de Letras](docs/screenshots/estacion-03.jpg) | ![Vestidor](docs/screenshots/vestidor.jpg) | ![Orientación Bedrock](docs/screenshots/reporte.jpg) |
-| *Asociación auditiva y visual de rimas (`GATO` / `Pato`) con pistas.* | *Discriminación tranquila de letras espejo (`b/d`, `p/q`) sin prisas.* | *Recompensas sin prisa para personalizar a Bacon y los demás compañeros.* | *Seguimiento de progreso en DynamoDB y orientación con Amazon Bedrock.* |
+| ![Estación 01 · Burbuja de Sonidos](docs/screenshots/estacion-01.jpg) | ![Estación 02 · Eco de Rimas](docs/screenshots/estacion-02.jpg) | ![Estación 03 · Espejo de Letras](docs/screenshots/estacion-03.jpg) | ![Estación 04 · Tren de Sílabas](docs/screenshots/estacion-04.jpg) |
+| *Identificación de sonido inicial (`SOL`) con audio Normal o Despacito.* | *Asociación auditiva y visual de rimas (`GATO` / `Pato`) con pistas.* | *Discriminación tranquila de letras espejo (`b/d`, `p/q`) sin prisas.* | *Construcción y segmentación silábica enganchando vagones en la vía.* |
 
-> 💡 **Nota para el repositorio:** Guarda las capturas de pantalla en la carpeta `docs/screenshots/` con los nombres correspondientes (`portada.png`, `etapas.png`, `sendero.png`, `estacion-01.png`, `estacion-02.png`, `estacion-03.png`, `vestidor.png`, `familia-aula.png`) para que se muestren automáticamente en GitHub.
+| Vestidor de Compañeros | Reporte para Familia y Aula | Progreso | Orientación |
+| :---: | :---: | :---: | :---: |
+| ![Vestidor de Compañeros](docs/screenshots/vestidor.jpg) | ![Reporte para Familia y Aula](docs/screenshots/reporte.jpg) | ![Progreso](docs/screenshots/progreso.jpg) | ![Orientación](docs/screenshots/orientacion.jpg) |
+| *Recompensas sin prisa para personalizar a Bacon y los demás compañeros.* | *Patrones observados y actividades prácticas sin pantallas para casa.* | *Indicadores cualitativos por estación fonológica y guardado en DynamoDB.* | *Orientación pedagógica generada con IA mediante Amazon Bedrock (Nova Lite).* |
 
 ---
 
