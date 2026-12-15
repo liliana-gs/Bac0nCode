@@ -24,12 +24,12 @@ A continuación se muestran las vistas principales del cuaderno interactivo en f
 
 | Portada Editorial | Selección de Etapa | Sendero de Lectura | Estación 01 · Burbuja de Sonidos |
 | :---: | :---: | :---: | :---: |
-| ![Portada Editorial](docs/screenshots/portada.png) | ![Selección de Etapa](docs/screenshots/etapas.png) | ![Sendero de Lectura](docs/screenshots/sendero.png) | ![Burbuja de Sonidos](docs/screenshots/estacion-01.png) |
+| ![Portada Editorial](docs/screenshots/portada.jpg) | ![Selección de Etapa](docs/screenshots/etapas.jpg) | ![Sendero de Lectura](docs/screenshots/sendero.jpg) | ![Burbuja de Sonidos](docs/screenshots/estacion-01.jpg) |
 | *Bienvenida al cuaderno fonológico sin cronómetros ni castigos.* | *Adaptación por edad: Etapa Semilla (4–6 años) y Etapa Explorador (7–9 años).* | *Recorrido libre por las 4 estaciones fonológicas con Bacon.* | *Identificación de sonido inicial (`SOL`) con narración Normal o Despacito.* |
 
 | Estación 02 · Eco de Rimas | Estación 03 · Espejo de Letras | Vestidor de Compañeros | Familia y Aula (Orientación IA) |
 | :---: | :---: | :---: | :---: |
-| ![Eco de Rimas](docs/screenshots/estacion-02.png) | ![Espejo de Letras](docs/screenshots/estacion-03.png) | ![Vestidor](docs/screenshots/vestidor.png) | ![Orientación Bedrock](docs/screenshots/familia-aula.png) |
+| ![Eco de Rimas](docs/screenshots/estacion-02.jpg) | ![Espejo de Letras](docs/screenshots/estacion-03.jpg) | ![Vestidor](docs/screenshots/vestidor.jpg) | ![Orientación Bedrock](docs/screenshots/reporte.jpg) |
 | *Asociación auditiva y visual de rimas (`GATO` / `Pato`) con pistas.* | *Discriminación tranquila de letras espejo (`b/d`, `p/q`) sin prisas.* | *Recompensas sin prisa para personalizar a Bacon y los demás compañeros.* | *Seguimiento de progreso en DynamoDB y orientación con Amazon Bedrock.* |
 
 > 💡 **Nota para el repositorio:** Guarda las capturas de pantalla en la carpeta `docs/screenshots/` con los nombres correspondientes (`portada.png`, `etapas.png`, `sendero.png`, `estacion-01.png`, `estacion-02.png`, `estacion-03.png`, `vestidor.png`, `familia-aula.png`) para que se muestren automáticamente en GitHub.
